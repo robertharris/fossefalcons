@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:59:18+00:00",
+  "updated": "2026-11-29T22:31:38+00:00",
   "groups": {
     "u12": {
       "fixture": {
@@ -11,14 +11,6 @@
         "home": true
       },
       "training": [
-        {
-          "title": "U12 training only ",
-          "start": "2026-11-29T13:00:00+00:00",
-          "end": "2026-11-29T14:30:00+00:00",
-          "location": "Shipston-on-Stour Rugby Football Club, Shipston-on-Stour",
-          "opponent": null,
-          "home": null
-        },
         {
           "title": "Mid week training - Trinty ",
           "start": "2026-12-02T18:30:00+00:00",
@@ -218,8 +210,8 @@
           "location": "Hailey Road Witney UNITED KINGDOM OXFORDSHIRE OX29 9UH",
           "opponent": "Witney ",
           "home": false,
-          "team_score": null,
-          "opponent_score": null
+          "team_score": 42,
+          "opponent_score": 0
         },
         {
           "title": "Ampthill  \u2013 Fosse U14 2026-27",
@@ -345,12 +337,12 @@
     },
     "u16": {
       "fixture": {
-        "title": "Fosse U16  \u2013 Leicester Forest ",
-        "start": "2026-11-29T13:00:00+00:00",
-        "end": "2026-11-29T14:00:00+00:00",
-        "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
-        "opponent": "Leicester Forest ",
-        "home": true
+        "title": "Lutterworth  \u2013 Fosse U16 ",
+        "start": "2026-12-06T13:00:00+00:00",
+        "end": "2026-12-06T14:00:00+00:00",
+        "location": "Lutterworth RFC, Ashby Lane, Lutterworth",
+        "opponent": "Lutterworth ",
+        "home": false
       },
       "training": [
         {
@@ -440,8 +432,8 @@
           "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
           "opponent": "Leicester Forest ",
           "home": true,
-          "team_score": null,
-          "opponent_score": null
+          "team_score": 52,
+          "opponent_score": 26
         },
         {
           "title": "Lutterworth  \u2013 Fosse U16 ",
