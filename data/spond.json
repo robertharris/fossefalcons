@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-02T13:37:50+00:00",
+  "updated": "2026-12-03T17:55:03+00:00",
   "groups": {
     "u12": {
       "fixture": {
         "title": "Fosse U12 2026-27 \u2013 Kenilworth ",
         "start": "2026-12-06T13:00:00+00:00",
         "end": "2026-12-06T14:00:00+00:00",
-        "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
+        "location": "Shipston-on-Stour Rugby Football Club, Shipston-on-Stour",
         "opponent": "Kenilworth ",
         "home": true
       },
       "training": [
         {
-          "title": "Mid week training - Trinty ",
-          "start": "2026-12-02T18:30:00+00:00",
-          "end": "2026-12-02T20:00:00+00:00",
-          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+          "title": "Midweek training - Old Leams ",
+          "start": "2026-12-09T18:30:00+00:00",
+          "end": "2026-12-09T19:45:00+00:00",
+          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
           "opponent": null,
           "home": null
         },
@@ -73,7 +73,7 @@
           "title": "Fosse U12 2026-27 \u2013 Kenilworth ",
           "start": "2026-12-06T13:00:00+00:00",
           "end": "2026-12-06T14:00:00+00:00",
-          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
+          "location": "Shipston-on-Stour Rugby Football Club, Shipston-on-Stour",
           "opponent": "Kenilworth ",
           "home": true,
           "team_score": null,
@@ -142,18 +142,18 @@
       },
       "training": [
         {
-          "title": "Mid week training - Trinty ",
-          "start": "2026-12-02T18:30:00+00:00",
-          "end": "2026-12-02T20:00:00+00:00",
-          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+          "title": "Midweek training - Old Leams ",
+          "start": "2026-12-09T18:30:00+00:00",
+          "end": "2026-12-09T19:45:00+00:00",
+          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
           "opponent": null,
           "home": null
         },
         {
-          "title": "Midweek training - Shipston",
-          "start": "2026-12-09T18:30:00+00:00",
-          "end": "2026-12-09T19:45:00+00:00",
-          "location": "Shipston-on-Stour Rugby Football Club, Shipston-on-Stour",
+          "title": "Midweek training - Stratford ",
+          "start": "2026-12-16T18:30:00+00:00",
+          "end": "2026-12-16T19:45:00+00:00",
+          "location": "Stratford upon Avon Rugby Club, Loxley Road, Stratford-upon-Avon",
           "opponent": null,
           "home": null
         }
@@ -362,18 +362,18 @@
       },
       "training": [
         {
-          "title": "Mid week training - Trinty ",
-          "start": "2026-12-02T18:30:00+00:00",
-          "end": "2026-12-02T20:00:00+00:00",
-          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
-          "opponent": null,
-          "home": null
-        },
-        {
           "title": "Mid week training - Old Leams",
           "start": "2026-12-09T18:30:00+00:00",
           "end": "2026-12-09T19:45:00+00:00",
           "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
+          "opponent": null,
+          "home": null
+        },
+        {
+          "title": "Midweek training - Stratford ",
+          "start": "2026-12-16T18:30:00+00:00",
+          "end": "2026-12-16T19:45:00+00:00",
+          "location": "Stratford upon Avon Rugby Club, Loxley Road, Stratford-upon-Avon",
           "opponent": null,
           "home": null
         }
