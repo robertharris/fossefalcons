@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:40:07+00:00",
+  "updated": "2026-12-07T21:28:40+00:00",
   "groups": {
     "u12": {
       "fixture": {
@@ -20,10 +20,10 @@
           "home": null
         },
         {
-          "title": "Midweek training - Stratford ",
-          "start": "2026-12-16T18:30:00+00:00",
-          "end": "2026-12-16T19:45:00+00:00",
-          "location": "Stratford upon Avon Rugby Club, Loxley Road, Stratford-upon-Avon",
+          "title": "U12s training ",
+          "start": "2026-12-13T13:00:00+00:00",
+          "end": "2026-12-13T14:00:00+00:00",
+          "location": null,
           "opponent": null,
           "home": null
         }
@@ -133,12 +133,12 @@
     },
     "u14": {
       "fixture": {
-        "title": "Northampton BBOB  \u2013 Fosse U14 2026-27",
-        "start": "2027-01-24T13:00:00+00:00",
-        "end": "2027-01-24T14:00:00+00:00",
-        "location": null,
-        "opponent": "Northampton BBOB ",
-        "home": false
+        "title": "Fosse U14 2026-27 \u2013 Market Bosworth ",
+        "start": "2027-01-10T13:00:00+00:00",
+        "end": "2027-01-10T14:00:00+00:00",
+        "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+        "opponent": "Market Bosworth ",
+        "home": true
       },
       "training": [
         {
@@ -238,6 +238,16 @@
           "home": false,
           "team_score": 32,
           "opponent_score": 19
+        },
+        {
+          "title": "Fosse U14 2026-27 \u2013 Market Bosworth ",
+          "start": "2027-01-10T13:00:00+00:00",
+          "end": "2027-01-10T14:00:00+00:00",
+          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+          "opponent": "Market Bosworth ",
+          "home": true,
+          "team_score": null,
+          "opponent_score": null
         },
         {
           "title": "Northampton BBOB  \u2013 Fosse U14 2026-27",
@@ -483,7 +493,7 @@
           "title": "Fosse U16  \u2013 Market Bosworth ",
           "start": "2027-01-10T13:00:00+00:00",
           "end": "2027-01-10T14:00:00+00:00",
-          "location": null,
+          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
           "opponent": "Market Bosworth ",
           "home": true,
           "team_score": null,
