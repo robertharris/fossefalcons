@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07T21:28:40+00:00",
+  "updated": "2026-12-08T10:05:14+00:00",
   "groups": {
     "u12": {
       "fixture": {
-        "title": "Northampton BBOB  \u2013 Fosse U12 2026-27",
-        "start": "2027-01-24T13:00:00+00:00",
-        "end": "2027-01-24T14:00:00+00:00",
-        "location": null,
-        "opponent": "Northampton BBOB ",
-        "home": false
+        "title": "Fosse U12 2026-27 \u2013 Willenhall ",
+        "start": "2027-01-17T13:00:00+00:00",
+        "end": "2027-01-17T14:00:00+00:00",
+        "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
+        "opponent": "Willenhall ",
+        "home": true
       },
       "training": [
         {
@@ -76,6 +76,26 @@
           "location": "Shipston-on-Stour Rugby Football Club, Shipston-on-Stour",
           "opponent": "Kenilworth ",
           "home": true,
+          "team_score": null,
+          "opponent_score": null
+        },
+        {
+          "title": "Fosse U12 2026-27 \u2013 Willenhall ",
+          "start": "2027-01-17T13:00:00+00:00",
+          "end": "2027-01-17T14:00:00+00:00",
+          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
+          "opponent": "Willenhall ",
+          "home": true,
+          "team_score": null,
+          "opponent_score": null
+        },
+        {
+          "title": "Northampton BBOB  \u2013 Fosse u12 2026-27",
+          "start": "2027-01-24T13:00:00+00:00",
+          "end": "2027-01-24T14:00:00+00:00",
+          "location": "St Andrew's Road, Northampton, Northamptonshire, NN1 2PQ",
+          "opponent": "Northampton BBOB ",
+          "home": false,
           "team_score": null,
           "opponent_score": null
         },
@@ -253,7 +273,7 @@
           "title": "Northampton BBOB  \u2013 Fosse U14 2026-27",
           "start": "2027-01-24T13:00:00+00:00",
           "end": "2027-01-24T14:00:00+00:00",
-          "location": null,
+          "location": "St Andrew's Road, Northampton, Northamptonshire, NN1 2PQ",
           "opponent": "Northampton BBOB ",
           "home": false,
           "team_score": null,
