@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:05:14+00:00",
+  "updated": "2026-12-09T10:03:35+00:00",
   "groups": {
     "u12": {
       "fixture": {
@@ -22,8 +22,8 @@
         {
           "title": "U12s training ",
           "start": "2026-12-13T13:00:00+00:00",
-          "end": "2026-12-13T14:00:00+00:00",
-          "location": null,
+          "end": "2026-12-13T14:30:00+00:00",
+          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
           "opponent": null,
           "home": null
         }
