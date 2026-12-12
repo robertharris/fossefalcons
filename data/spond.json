@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:32:37+00:00",
+  "updated": "2026-12-12T23:44:29+00:00",
   "groups": {
     "u12": {
       "fixture": {
@@ -383,11 +383,11 @@
     },
     "u16": {
       "fixture": {
-        "title": "Fosse U16  \u2013 Bugbrooke ",
-        "start": "2026-12-20T13:00:00+00:00",
-        "end": "2026-12-20T15:00:00+00:00",
-        "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
-        "opponent": "Bugbrooke ",
+        "title": "Fosse U16  \u2013 Market Bosworth ",
+        "start": "2027-01-10T13:00:00+00:00",
+        "end": "2027-01-10T14:00:00+00:00",
+        "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+        "opponent": "Market Bosworth ",
         "home": true
       },
       "training": [
@@ -400,10 +400,10 @@
           "home": null
         },
         {
-          "title": "All age group post Xmas training ",
-          "start": "2027-01-03T10:30:00+00:00",
-          "end": "2027-01-03T12:01:00+00:00",
-          "location": "Trinity Guild Rugby Football Club, Segro Park, Samaritan Way, Coventry",
+          "title": "Fosse U16  - training  ",
+          "start": "2026-12-20T13:00:00+00:00",
+          "end": "2026-12-20T15:00:00+00:00",
+          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
           "opponent": null,
           "home": null
         }
@@ -498,16 +498,6 @@
           "home": false,
           "team_score": 50,
           "opponent_score": 0
-        },
-        {
-          "title": "Fosse U16  \u2013 Bugbrooke ",
-          "start": "2026-12-20T13:00:00+00:00",
-          "end": "2026-12-20T15:00:00+00:00",
-          "location": "Old Leamingtonians Rugby Football Club, Blackdown, Leamington Spa",
-          "opponent": "Bugbrooke ",
-          "home": true,
-          "team_score": null,
-          "opponent_score": null
         },
         {
           "title": "Fosse U16  \u2013 Market Bosworth ",
